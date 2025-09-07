@@ -8,33 +8,33 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone, I am <span className="purple">Soumyajit Behera </span>
-            from <span className="purple"> Bhubaneswar, India.</span>
+            Hi everyone, I am <span className="purple">Shreyas M N </span>
+            from <span className="purple"> Bangalore, India</span>
             <br />
-            I am currently employed as a software developer at Juspay.
+            I am currently in my final year of Engineering at BNMIT! 
             <br />
-            I have completed Integrated MSc (IMSc) in Maths and Computing at BIT
-            Mesra.
+            I am an aspiring Software Engineer interested in problem solving and tech!
             <br />
             <br />
             Apart from coding, some other activities that I love to do!
           </p>
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games
+            Hiking
             </li>
             <li className="about-activity">
-              <ImPointRight /> Writing Tech Blogs
+            Writing Blogs & Articles
             </li>
             <li className="about-activity">
-              <ImPointRight /> Travelling
+            Watching Movies & TV Shows
             </li>
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            "Can a man be brave if he's afraid? That's the only time he can be brave!"
+            {" "}
           </p>
-          <footer className="blockquote-footer">Soumyajit</footer>
+          <footer className="blockquote-footer"></footer>
         </blockquote>
       </Card.Body>
     </Card>
